@@ -27,6 +27,4 @@ Homestead.yaml
 Thumbs.db
 database/*.sql
 kelompok-3-sistem-rekomendasi-mahasiswa-peserta-lomba-main/vendor/
-"/vendor" 
-"*.xlsx" 
-"*.xlsx" 
+*.xlsx
